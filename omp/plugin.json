@@ -1,6 +1,6 @@
 {
   "name": "om-pstack",
-  "version": "omp-0.15.48-430a0634bc07",
+  "version": "omp-0.15.49-2748411e796a",
   "description": "Poteto's pstack skills adapted for OMP, automatically tracking cursor/plugins.",
   "author": {
     "name": "Lauren Tan"
