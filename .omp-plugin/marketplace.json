@@ -7,7 +7,7 @@
     {
       "name": "om-pstack",
       "source": "./omp",
-      "version": "omp-0.15.49-2748411e796a",
+      "version": "omp-0.15.50-fb5502218c3e",
       "description": "Poteto's pstack skills adapted for OMP.",
       "homepage": "https://github.com/satansdeer/om-pstack"
     }
